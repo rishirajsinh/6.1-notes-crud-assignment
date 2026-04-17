@@ -3,4 +3,6 @@ const noteController = require('../controllers/note.controller');
 
 const router = express.Router();
 
+router.post('/', noteController.createNote);
+
 module.exports = router;
