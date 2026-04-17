@@ -3,6 +3,7 @@ const noteController = require('../controllers/note.controller');
 
 const router = express.Router();
 
+router.post('/bulk', noteController.createBulkNotes);
 router.post('/', noteController.createNote);
 
 module.exports = router;
