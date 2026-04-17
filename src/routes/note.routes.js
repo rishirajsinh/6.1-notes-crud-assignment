@@ -5,6 +5,7 @@ const router = express.Router();
 
 router.get('/', noteController.getNotes);
 router.get('/:id', noteController.getNoteById);
+router.put('/:id', noteController.replaceNote);
 router.post('/bulk', noteController.createBulkNotes);
 router.post('/', noteController.createNote);
 
